@@ -740,10 +740,13 @@ button.btn-cli { cursor: pointer; }
   text-align: left;
   padding: 0.6rem 0.8rem;
   border-bottom: 1px solid var(--border);
-  white-space: nowrap;
+  vertical-align: top;
 }
 .data-table th { color: var(--amber); font-size: 0.72rem; text-transform: uppercase; }
-.data-table td:first-child { color: var(--text-bright); }
+.data-table td:first-child { color: var(--text-bright); white-space: nowrap; }
+.data-table .rk { display: block; color: var(--green); font-weight: 700; font-size: 1.05rem; }
+.data-table .rk-sub { display: block; color: var(--text-dim, #8b95a7); font-size: 0.72rem; margin-top: 0.15rem; }
+.data-table tbody tr:first-child td:not(:first-child) { background: rgba(0,255,100,0.04); }
 
 .bars { display: flex; flex-direction: column; gap: 0.7rem; margin-top: 0.9rem; }
 .bar-row {
